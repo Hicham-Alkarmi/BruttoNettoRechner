@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Gehaltsrechner</title>
+</head>
+<body>
+<h1>Alle Mitarbeiter</h1>
+<table border="1">
+  <tr>
+    <th>Name</th>
+    <th>Alter</th>
+    <th>Kinder</th>
+    <th>Abschluss</th>
+    <th>Familienstand</th>
+    <th>Steuerklasse</th>
+    <th>Grundgehalt</th>
+    <th>Brutto mit Bonus</th>
+    <th>Netto</th>
+  </tr>
+  <tr th:each="m : ${mitarbeiterListe}">
+    <td th:text="${m.name}"></td>
+    <td th:text="${m.alter.age}"></td>
+    <td th:text="${m.kinder.kinder}"></td>
+    <td th:text="${m.abschluss.abschluss}"></td>
+    <td th:text="${m.familienstand}"></td>
+    <td th:text="${m.steuerklasse}"></td>
+    <td th:text="${m.bruttoGehalt.grundgehalt}"></td>
+    <td th:text="${m.bruttoGehalt.gesamtBruttoGehalt}"></td>
+    <td th:text="${m.netto}"></td>
+  </tr>
+</table>
+</body>
+</html>

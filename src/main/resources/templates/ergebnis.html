@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Gehaltsrechner Ergebnis</title>
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+<h2>Ergebnis</h2>
+
+<p><strong>Name:</strong> <span th:text="${mitarbeiter.name}"></span></p>
+<p><strong>Alter:</strong> <span th:text="${mitarbeiter.alter.age}"></span></p>
+<p><strong>Kinder:</strong> <span th:text="${mitarbeiter.kinder.kinder}"></span></p>
+<p><strong>Abschluss:</strong> <span th:text="${mitarbeiter.abschluss.abschluss}"></span></p>
+<p><strong>Bruttogehalt:</strong> <span th:text="${mitarbeiter.bruttoGehalt.grundgehalt}"></span></p>
+<p><strong>Steuerklasse:</strong> <span th:text="${mitarbeiter.steuerklasse.steuerklasse}"></span></p>
+<p><strong>Netto:</strong> <span th:text="${netto}"></span></p>
+
+<a href="/formular" class="btn btn-secondary mt-3">← Neue Eingabe</a>
+<a href="/alle-mitarbeiter" class="btn btn-link mt-3">→ Mitarbeiterübersicht</a>
+</body>
+</html>
